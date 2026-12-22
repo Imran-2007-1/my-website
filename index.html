@@ -1,197 +1,83 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Mera Resume</title>
+    <title> student registration form</title>
 </head>
-<body>
 
-  <!-- ===== HEADER ===== -->
-  <center>
-    <h1>MOHD IMRAN</h1>
-    <p><b>Student | Web Learner </b></p>
-    <p>
-      📧 imrancb9517@gmail.com &nbsp;|&nbsp;
-      📱 +91 8604779517 &nbsp;|&nbsp;
-      📍 Uttar Pradesh , India
-    </p>
-  </center>
+<body bgcolor="skyblue">
+    <center>
+        <h1>STUDENT REGISTRATION FORM</h1>
+    </center>
+    <TABLE align="center" cellpadding="10" border="5">
 
-  <hr>
+        <!---------first name------------------------------------------>
+        <tr>
+            <td>name</td>
+            <td><input type="text" name="first name" maxlength="30" />
+                (30 characters a-z and A-z)
+            </td>
+        </tr>
 
-  <!-- ===== OBJECTIVE ===== -->
-  <h2>🎯 Career Objective</h2>
-  <p>
-    Main ek <b>mehnati aur curious student</b> hoon abhi MDcA kar raha hu.
-    Mera goal hai ek acchi data analist me
-    apna career banana. Mujhe nayi cheezein seekhna bahut pasand hai.
-  </p>
+        <!---------course applied for------------------------------------------>
+        <tr>
+            <td>course applied for</td>
+            <td>
+                <select name="course">
+                    <option value="MCA">MCA</option>
+                    <option value="BCA">BCA</option>
+                    <option value="PGDCA">PGDCA</option>
+                    <option value="OLEVEL">OLEVEL</option>
+                </select>
+            </td>
+        </tr>
 
-  <hr>
+        <!--------GENDER----------------------------------------------------->
+        <tr>
+            <td>gender</td>
+            <td>
+                male<input type="radio" name="gender" value="male" />
+                female<input type="radio" name="gender" value="female" />
+            </td>
+        </tr>
 
-  <!-- ===== EDUCATION ===== -->
-  <h2>🎓 Education</h2>
-  <table border="1" cellpadding="8" cellspacing="0">
-    <tr>
-      <th>Class</th>
-      <th>School/Institute</th>
-      <th>Year</th>
-      <th>Result</th>
-    </tr>
-    <tr>
-      <td>10th</td>
-      <td>DEFFODALS CONVENT School</td>
-      <td>2023</td>
-      <td>62.5%</td>
-    </tr>
-    <tr>
-      <td>12th</td>
-      <td>CITY CONVENT School</td>
-      <td>2026</td>
-      <td>59.8%</td>
-    </tr>
-    <tr>
-      <td>MDCA</td>
-      <td> POWER VISION</td>
-      <td>2026</td>
-      <td>Chalu hai</td>
-    </tr>
-  </table>
+        <!------Address----------------------------------------------------->
+        <tr>
+            <td>address <br /> <br /> <br /> <br></td>
+            <td><textarea name="address" rows="4" cols="30"></textarea></td>
+        </tr>
 
-  <hr>
+        <!------country----------------------------------------------------->
+        <tr>
+            <td>
+                country
+            </td>
+            <td><input type="text" name="country" value="india" readonly="readonly" /></td>
+        </tr>
 
-  <!-- ===== SKILLS ===== -->
-  <h2>💪 Skills</h2>
-  <ul>
-    <li><b>HTML</b> — headings, lists, tables, links, images</li>
-    <li><b>Computer Basics</b> — MS Word, MS Excel</li>
-    <li><b>Communication</b> — Hindi, English</li>
-    <li><b>Time Management</b> — padhai aur practice dono</li>
-  </ul>
+        <!-------------------Hobbies------------------------------------------>
+        <tr>
+            <td>hobbies<br /><br /></td>
+            <td>
+                Drawing
+                <input type="checkbox" name="hobby Drawing" value="Drawing" />
+                singing
+                <input type="checkbox" name="hobby singing" value="singing" />
+                dancing
+                <input type="checkbox" name="hobby dancing" value="dancing" />
+                sketching
+                <input type="checkbox" name="hobby sketching" value="sketching" />
+            </td>
+        </tr>
 
-  <hr>
-
-  <!-- ===== PROJECTS ===== -->
-  <h2>🛠️ Projects</h2>
-  <ol>
-    <li>
-      <b>My First Website</b><mark> :-uniqe baat ye hai ke ye CROME OS par bani hai</mark>
-      jisme headings, lists aur links use kiye hai.
-    </li>
-  </ol>
-
-  <hr>
-
-  <!-- ===== HOBBIES ===== -->
-  <h2>🎨 Hobbies</h2>
-  <ul>
-    <li>Sports khelna</li>
-    <li>Anime dekhna</li>
-    <li>Explore karna</li>
-    <li>Nayi websites dekhna aur samajhna</li>
-  </ul>
-
-  <hr>
-
-  <!-- ===== LANGUAGES ===== -->
-  <h2>🗣️ Languages</h2>
-  <table border="1" cellpadding="8" cellspacing="0">
-    <tr>
-      <th>Language</th>
-      <th>Read</th>
-      <th>Write</th>
-      <th>Speak</th>
-    </tr>
-    <tr>
-      <td>Hindi</td>
-      <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
-    </tr>
-    <tr>
-      <td>English</td>
-      <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
-    </tr>
-    <tr>
-      <td>Urdu</td>
-      <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
-    </tr>
-  </table>
-
-<hr>
-
-  <center>
-    <h1>🦸 MERA FAVOURITE HERO</h1>
-    <img src="WhatsApp Image 2026-12-19 at 8.27.00 PM.jpeg" lingth="175" width="130">
-    <h2>IRON MAN</h2>
-    <p><i>"Genius, Billionaire, Playboy, Philanthropist"</i></p>
-  </center>
-
-  <hr>
-
-  <h2>💥 Hero Ki Taakat (Powers)</h2>
-  <ul>
-    <li>🧠 Super Genius Brain</li>
-    <li>🛡️ Iron Suit — bulletproof</li>
-    <li>🚀 Udne ki taakat</li>
-    <li>💣 Repulsor Blast</li>
-  </ul>
-
-  <hr>
-
-  <h2>📊 Hero Ka Score Card</h2>
-  <table border="1" cellpadding="8">
-    <tr>
-      <th>Category</th>
-      <th>Rating (10 me se)</th>
-    </tr>
-    <tr>
-      <td>Bravery</td>
-      <td>10 ⭐</td>
-    </tr>
-    <tr>
-      <td>Brain</td>
-      <td>10 ⭐</td>
-    </tr>
-    <tr>
-      <td>Style</td>
-      <td>9 ⭐</td>
-    </tr>
-    <tr>
-      <td>Humor</td>
-      <td>8 ⭐</td>
-    </tr>
-  </table>
-
-  <hr>
-
-  <h2>🎬 Hero Ki Movies</h2>
-  <ol>
-    <li>Iron Man (2008)</li>
-    <li>Iron Man 2 (2010)</li>
-    <li>Iron Man 3 (2013)</li>
-    <li>Avengers: Endgame (2019)</li>
-    <li>Avengers:doomsday (2026)</li>
-  </ol>
-
-  <hr>
-
-  <h2>🔗 Hero Ke Baare Me Aur Jaanо</h2>
-  <p>
-    <a href="https://en.wikipedia.org/wiki/Iron_Man" target="_blank">
-      Wikipedia par padho
-    </a>
-  </p>
-
-  <hr>
-
-  <center>
-    <p><b>Mera Rating: 10/10 🔥</b></p>
-    <p><i>Made by: Mohd Imran — 2026</i></p>
-  </center>
+        <!-------------------submit and reset------------------------------------------>
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="submit">
+                <input type="reset" value="reset">
+            </td>
+        </tr>
+    </TABLE>
+    </form>
 
 </body>
 </html>
