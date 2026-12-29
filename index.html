@@ -3,75 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form</title>
+    <title>Document</title>
 </head>
-<body bgcolor="grey" align="center">
-
-<div class="form-container">
-    <h2>Registration form</h2>
-    
-    <form>
-        <table align="center">
-            <tr>
-                <td class="label"><label for="fname">First Name</label></td>
-                <td class="input"><input type="text" id="fname" name="fname">
-                    <br>
-                    <audio controls>
-                        <source src="fname.ogg" type="audio/mpeg">
-                    </td>
-            </tr>
-            <tr>
-                <td class="label"><label for="lname">Last Name</label></td>
-                <td class="input"><input type="text" id="lname" name="lname">
-                    <br>
-                <audio controls>
-                        <source src="lname.ogg" type="audio/mpeg"></td>
-            </tr>
-            <tr>
-                <td class="label"><label for="nickname">Nick Name</label></td>
-                <td class="input"><input type="text" id="nickname" name="nickname"></td>
-            </tr>
-            <tr>
-                <td class="label"><label for="email">e-mail</label></td>
-                <td class="input"><input type="email" id="email" name="email"></td>
-            </tr>
-            <tr>
-                <td class="label"><label for="password">Password</label></td>
-                <td class="input"><input type="password" id="password" name="password"></td>
-            </tr>
-            <tr>
-                <td class="label"><label for="dob">Date of Birth</label></td>
-                <td class="input"><input type="text" id="dob" name="dob"></td>
-            </tr>
-            <tr>
-                <td class="label">Gender</td>
-                <td class="input gender-group">
-                    <input type="radio" id="male" name="gender" value="male">
-                    <label for="male">Male</label>
-                    
-                    <input type="radio" id="female" name="gender" value="female">
-                    <label for="female">Female</label>
-                    
-                    <input type="radio" id="others" name="gender" value="others">
-                    <label for="others">Others</label>
-                </td>
-            </tr>
-            <tr>
-                <td class="label"><label for="mobile">Mobile</label></td>
-                <td class="input"><input type="text" id="mobile" name="mobile"></td>
-            </tr>
-            <tr>
-                <td class="label"><label for="address">Address</label></td>
-                <td class="input"><textarea id="address" name="address"></textarea></td>
-            </tr>
-        </table>
-
-        <div class="button-group">
-            <input type="submit" value="submit">
-            <input type="reset" value="reset">
-        </div>
-    </form>
-</div>
-
+<body>
+    <h2>PROGRAM 3</h2>
+    <h1>MOVING CIRCLE ANIMATION</h1>
+    <svg width="400" height="100">
+        <circle cx="50" cy="50" r="20" fill="blue">
+            <!--ANIMATION-->
+            <animate attributeName="cx"
+                     from="50" to="350"
+                     dur="2s"
+                     repeatCount="indefinite" />
+        </circle>
+    </svg>
 </body>
 </html>
